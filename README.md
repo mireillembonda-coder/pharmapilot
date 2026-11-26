@@ -13,7 +13,7 @@ React 18 · TypeScript · Vite · Tailwind CSS · Shadcn UI (Radix) · Recharts 
 ## Démarrer
 
 ```bash
-cd pharmapilot
+# (le projet est à la racine du dépôt)
 npm install
 cp .env.example .env        # optionnel : renseigner Supabase
 npm run dev                 # http://localhost:5173
@@ -82,3 +82,10 @@ La liste de référence est `src/config/features.ts` (affichée aussi dans **Par
 | Abonnement | Grille tarifaire définitive (actuelle : indicative), paiement (carte, mobile money), facturation |
 | Auth | Mot de passe oublié, ajout d'officine depuis l'interface |
 | Design | Mode sombre (couleurs de graphiques à valider sur fond sombre) |
+
+## Mise en ligne
+
+- Dépôt : `mireillembonda-coder/pharmapilot` (anciennement dossier `pharmapilot/` de la branche `ccr-7da3e2f9-abjwby` du dépôt `discipolat`).
+- En ligne : https://pharmapilot-ai.netlify.app
+- **Vérification automatique** : à chaque push et pull request, GitHub Actions compile le projet (`.github/workflows/ci.yml`).
+- **Publication** : Netlify, relié à ce dépôt (branche `main`). Les réglages de build sont dans `netlify.toml` (`npm run build`, dossier `dist`).
